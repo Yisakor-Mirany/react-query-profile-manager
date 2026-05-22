@@ -1,0 +1,8 @@
+{
+  "profile": {
+    "username": "johndoe",
+    "email": "john@example.com",
+    "bio": "Frontend developer and React enthusiast.",
+    "notifications": true
+  }
+}
